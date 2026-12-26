@@ -1,0 +1,5 @@
+tag=v1.2.0
+file=ShakibAIHub-1.2.0.apk
+url=https://muse.ai/files/1573007685891659/2812022639227377/z6tu275uxcmwpry98zjx96dh/ShakibAIHub-1.2.0.apk
+sha256=3a2fe76d5dd05f5fd6cddd23f7f68fd73a352f89e4808310fc05988d96ee8b7f
+title=Shakib AI Hub 1.2.0

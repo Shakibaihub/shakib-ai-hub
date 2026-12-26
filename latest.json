@@ -2,7 +2,7 @@
   "android": {
     "sha256": "3bfd8b316bd951c3fbf89a637362359c34538275bbbb5926a8ad3ac2278ef04e",
     "size": 98895,
-    "url": "https://github.com/Shakibaihub/shakib-ai-hub/releases/download/v1.1.0/ShakibAIHub-1.1.0.apk"
+    "url": "https://github.com/Shakibaihub/shakib-ai-hub/releases/download/v1.1.1/ShakibAIHub-1.1.0.apk"
   },
   "notes": "আপডেট চেক যোগ হয়েছে: সেটিংস থেকে নিজে চাপ দিয়ে আপডেট খোঁজা যাবে, আর SHA-256 hash না মিললে ইনস্টল হবে না।",
   "pub_date": "2026-12-26T06:45:25Z",

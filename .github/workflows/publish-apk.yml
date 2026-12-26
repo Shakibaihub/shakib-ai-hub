@@ -1,0 +1,32 @@
+name: Publish APK release
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/update-release.txt"
+      - ".github/workflows/publish-apk.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download APK, verify SHA-256, publish release asset
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          get() { grep "^$1=" .github/update-release.txt | head -1 | cut -d= -f2-; }
+          TAG="$(get tag)"; FILE="$(get file)"; URL="$(get url)"; SHA="$(get sha256)"; TITLE="$(get title)"
+          echo "Publishing $FILE as release $TAG"
+          curl -fL "$URL" -o "$FILE"
+          echo "$SHA  $FILE" | sha256sum -c -
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$FILE" --clobber
+          else
+            gh release create "$TAG" "$FILE" --title "$TITLE" --notes "Shakib AI Hub $TAG"
+          fi

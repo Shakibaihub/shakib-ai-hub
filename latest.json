@@ -1,11 +1,11 @@
 {
   "android": {
-    "sha256": "3bfd8b316bd951c3fbf89a637362359c34538275bbbb5926a8ad3ac2278ef04e",
+    "sha256": "3a2fe76d5dd05f5fd6cddd23f7f68fd73a352f89e4808310fc05988d96ee8b7f",
     "size": 98895,
-    "url": "https://github.com/Shakibaihub/shakib-ai-hub/releases/download/v1.1.1/ShakibAIHub-1.1.0.apk"
+    "url": "https://github.com/Shakibaihub/shakib-ai-hub/releases/download/v1.2.0/ShakibAIHub-1.2.0.apk"
   },
-  "notes": "আপডেট চেক যোগ হয়েছে: সেটিংস থেকে নিজে চাপ দিয়ে আপডেট খোঁজা যাবে, আর SHA-256 hash না মিললে ইনস্টল হবে না।",
-  "pub_date": "2026-12-26T06:45:25Z",
-  "version": "1.1.0",
-  "versionCode": 2
+  "notes": "হোম পেজের বাটন দেখা না যাওয়ার ভুল ঠিক হয়েছে, আর আপডেটের লিংক আগে থেকে বসানো আছে।",
+  "pub_date": "2026-12-26T08:49:59Z",
+  "version": "1.2.0",
+  "versionCode": 3
 }
